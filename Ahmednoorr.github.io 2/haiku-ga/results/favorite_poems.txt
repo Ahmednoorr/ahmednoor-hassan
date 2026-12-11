@@ -1,0 +1,110 @@
+########## Migration: Never ##########
+
+[winter]  fitness 1.00
+december hardens
+softly among a snowdrift
+among hushed frostbite
+
+[spring]  fitness 0.96
+magnolia buds now
+thaw sprouts violet wanders
+humble green old rain
+
+[summer]  fitness 0.95
+fragile tent quivers
+muddy patient campfire
+shore into lily
+
+[autumn]  fitness 0.98
+crimson lantern bows
+above gentle september
+crisp foggy raven
+
+########## Migration: Every 50 ##########
+
+[winter]  fitness 0.98
+horizon hardens
+among wintry numb cabin
+glassy worn frostbite
+
+[spring]  fitness 0.96
+magnolia unfolds
+mossy bud sprouts worm stretches
+budding green old rain
+
+[summer]  fitness 0.96
+some lightning quivers
+lazy patient campfire
+dusk into lily
+
+[autumn]  fitness 0.99
+above sweater bows
+above scarlet september
+brown foggy raven
+
+########## Migration: Every 20 ##########
+
+[winter]  fitness 0.97
+icicle hardens
+sunset among ice quivers
+frigid faint frostbite
+
+[spring]  fitness 0.96
+magnolia opens
+crocus among stream freezes
+sudden wide iris
+
+[summer]  fitness 0.98
+fragile campfire
+under sunny firefly
+now into lemon
+
+[autumn]  fitness 1.00
+beneath corn tumbles
+hollow rusty november
+with foggy raven
+
+########## Migration: Every 5 ##########
+
+[winter]  fitness 0.99
+numb fire hardens
+frozen snowman with snowdrift
+each frigid echo
+
+[spring]  fitness 0.99
+this magnolia buds
+blooming petal with lilac
+each sudden thaw blooms
+
+[summer]  fitness 0.97
+wild cicada swims
+rocky temple with ocean
+sunny hammock burns
+
+[autumn]  fitness 0.97
+haystack beneath haze
+hollow crisp squirrel passes
+on narrow harvest
+
+########## Migration: Every gen ##########
+
+[winter]  fitness 0.97
+glassy cabin cools
+across wintry pine settles
+above snow hardens
+
+[spring]  fitness 0.97
+over seedling fades
+beneath dewy egg flutters
+verdant thaw passes
+
+[summer]  fitness 0.98
+salty hammock cools
+breezy scattered wave sizzles
+under noon shimmers
+
+[autumn]  fitness 0.97
+smoky finch darkens
+rusty scattered star scatters
+crimson wind crunches
+
